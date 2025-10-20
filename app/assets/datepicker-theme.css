@@ -1,0 +1,23 @@
+/* 🌊 Hellblaues Theme */
+.dp__theme_blue {
+  --dp-background-color: #f0f9ff;
+  --dp-text-color: #0c4a6e;
+  --dp-hover-color: #e0f2fe;
+  --dp-hover-text-color: #075985;
+  --dp-primary-color: #38bdf8;
+  --dp-border-color: #7dd3fc;
+  --dp-border-hover-color: #38bdf8;
+  --dp-icon-color: #0284c7;
+  --dp-success-color: #0ea5e9;
+}
+
+/* 🌑 Dunkles Theme */
+.dp__theme_dark {
+  --dp-background-color: #1e293b;
+  --dp-text-color: #f8fafc;
+  --dp-hover-color: #334155;
+  --dp-hover-text-color: #f8fafc;
+  --dp-primary-color: #38bdf8;
+  --dp-border-color: #475569;
+  --dp-icon-color: #94a3b8;
+}
